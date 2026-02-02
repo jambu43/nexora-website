@@ -13,22 +13,22 @@ export default function Footer() {
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: false, amount: 0.2 }}
       transition={{ duration: 0.8 }}
-      className="bg-gray-900 text-gray-400 py-20 border-t border-gray-100"
+      className="bg-gray-900 text-gray-400 py-20"
     >
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 lg:gap-16 mb-16">
           {/* Brand */}
           <div className="md:col-span-1">
             <Link href="/" className="flex items-center gap-3 mb-6">
-              <div className="relative w-8 h-8 brightness-0 invert opacity-80">
+              <div className="relative brightness-0 invert opacity-80">
                 <Image
                   src="/images/logo.png"
                   alt="Nexora Logo"
-                  fill
+                  width={200}
+                  height={200}
                   className="object-contain" //Removed brightness/invert as it's often handled by parent div or better image asset, but keeping parent opacity
                 />
               </div>
-              <span className="text-lg font-bold text-white tracking-tight">Nexora</span>
             </Link>
             <p className="text-sm leading-relaxed mb-6">
               La plateforme de référence pour les freelances et créateurs digitaux.
